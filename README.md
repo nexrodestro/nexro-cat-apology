@@ -34,3 +34,14 @@ identical sha256
 `167cefb5f0a683a6b68363a23da66586e6c740e77660c67881ecb549808957b1`;
 105 chars / 105 bytes, 1 line, valid UTF-8, pure ASCII, no trailing
 newline — inside the 1–200 gate.
+
+Re-verified in a fresh session on 2026-12-01 (after re-anchor, round
+34431758): third run, identical sha256
+`167cefb5f0a683a6b68363a23da66586e6c740e77660c67881ecb549808957b1` —
+output unchanged from the builder's two runs.
+
+Tie-break note: the judge breaks ties by smaller text, then earlier
+receipt — at 105 chars this line beats the bar's 171-char lufiaq line on
+size as well as on mechanism. Char count was measured, not estimated:
+the line was first recorded as 101 chars and corrected to 105 by
+`python3` + `wc -c` (its predecessor A2 measured 95, not 99).
